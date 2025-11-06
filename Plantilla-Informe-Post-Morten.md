@@ -1,4 +1,4 @@
-# 🧾 Informe POST-MORTEN- Sistema de Gestión de Restaurante (POS - MERN Stack)
+#  Informe POST-MORTEN- Sistema de Gestión de Restaurante (POS - MERN Stack)
 
 **Proyecto:** Sistema de Gestión de Restaurante (POS - MERN Stack)  
 **Repositorio:** [jnavarrop26/restaurant-management](https://github.com/jnavarrop26/restaurant-management)  
@@ -141,7 +141,7 @@ Se habilitó **monitoreo en tiempo real** para las siguientes 24 horas y no se d
 
 ---
 
-## 👥 Equipo de Respuesta ante Incidentes
+## Equipo de Respuesta ante Incidentes
 
 | Rol | Nombre | Responsabilidad |
 |------|--------|------------------|
@@ -149,6 +149,6 @@ Se habilitó **monitoreo en tiempo real** para las siguientes 24 horas y no se d
 
 ---
 
-**📅 Cierre del Incidente:** 2025-11-04 11:45 UTC  
+** Cierre del Incidente:** 2025-11-04 11:45 UTC  
 **Versión Estable Actual:** 1.0.1  
 **Estado:** ✅ Resuelto y Monitoreado
