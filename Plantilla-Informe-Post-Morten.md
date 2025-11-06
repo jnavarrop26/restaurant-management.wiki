@@ -1,4 +1,4 @@
-# 🧾 Informe de Incidente - Sistema de Gestión de Restaurante (POS - MERN Stack)
+# 🧾 Informe POST-MORTEN- Sistema de Gestión de Restaurante (POS - MERN Stack)
 
 **Proyecto:** Sistema de Gestión de Restaurante (POS - MERN Stack)  
 **Repositorio:** [jnavarrop26/restaurant-management](https://github.com/jnavarrop26/restaurant-management)  
@@ -10,7 +10,7 @@
 
 ---
 
-## 🧩 Título
+##  Título
 **Error en el cálculo de propinas al aplicar descuentos simultáneos en el módulo de pagos (DEF-023)**
 
 **Fecha Inicio del Evento:** 2025-11-04 09:30 UTC  
@@ -18,7 +18,7 @@
 
 ---
 
-## 🧠 Resumen
+##  Resumen
 
 El **4 de noviembre de 2025**, durante el lanzamiento inicial del Sistema POS en producción, se presentó un **incidente que afectó el cálculo de propinas** cuando se aplicaban descuentos simultáneamente.  
 El error provocaba un **sobrecobro entre $0.50 y $5.00** según el monto del pedido.  
@@ -27,7 +27,7 @@ El problema fue detectado **30 minutos después del despliegue** por el personal
 
 ---
 
-## ⚡ Impacto
+##  Impacto
 
 - **Duración total:** 2 horas y 15 minutos  
 - **Usuarios afectados:** 8 clientes (~15% de las transacciones en ese período)  
@@ -38,7 +38,7 @@ El problema fue detectado **30 minutos después del despliegue** por el personal
 
 ---
 
-## 🕒 Timeline Detallado
+##  Timeline Detallado
 
 | Hora (UTC) | Evento | Actor | Acción |
 |-------------|--------|--------|--------|
@@ -57,7 +57,7 @@ El problema fue detectado **30 minutos después del despliegue** por el personal
 
 ---
 
-## 🔍 Fases del Incidente
+##  Fases del Incidente
 
 ### **Fase 1: Detección (09:30 - 09:40)**  
 - 09:30 - Cajero procesa pedido #0008 con descuento del 20% y propina del 10%.  
@@ -78,7 +78,7 @@ El problema fue detectado **30 minutos después del despliegue** por el personal
 
 ---
 
-## ⚙️ Descripción del Problema
+##  Descripción del Problema
 
 ### **3.1 Síntomas**
 Al aplicar un descuento a una orden y posteriormente agregar una propina porcentual, el sistema calculaba la propina sobre el **total original** en lugar del **total con descuento aplicado**, generando sobrecobros de entre **$0.50 y $5.00** según el monto del pedido.
@@ -105,7 +105,7 @@ const calculateTip = (order) => {
   return tipAmount;
 };
 ```
-# 🧩 Factores que Contribuyeron a la Interrupción
+#  Factores que Contribuyeron a la Interrupción
 
 - Falta de priorización del defecto **DEF-023** en el backlog.  
 - Cobertura de pruebas insuficiente en casos combinados de **descuento + propina**.  
@@ -114,7 +114,7 @@ const calculateTip = (order) => {
 
 ---
 
-## 🧩 Resolución
+##  Resolución
 
 El equipo de backend desarrolló un **hotfix** para ajustar la función `calculateTip()`, corrigiendo la base del cálculo.  
 El parche fue desplegado a **producción a las 11:15 UTC**, con validación exitosa en una transacción real.  
@@ -122,7 +122,7 @@ Se habilitó **monitoreo en tiempo real** para las siguientes 24 horas y no se d
 
 ---
 
-## 📘 Lecciones Aprendidas
+##  Lecciones Aprendidas
 
 - Los **defectos conocidos** deben documentarse y priorizarse formalmente en el backlog.  
 - Se deben incluir **casos combinados (propina + descuento)** en el plan de pruebas automatizadas.  
@@ -131,7 +131,7 @@ Se habilitó **monitoreo en tiempo real** para las siguientes 24 horas y no se d
 
 ---
 
-## 🛠️ Medidas Correctivas y Preventivas
+##  Medidas Correctivas y Preventivas
 
 1. **Automatización de pruebas** para escenarios de descuento y propina (Jest + Cypress).  
 2. **Validación pre-despliegue** de todas las fórmulas de cálculo monetario.  
@@ -145,11 +145,7 @@ Se habilitó **monitoreo en tiempo real** para las siguientes 24 horas y no se d
 
 | Rol | Nombre | Responsabilidad |
 |------|--------|------------------|
-| Incident Manager | Laura Gómez | Coordinación general del incidente |
-| QA Lead | Jorge Navarro | Confirmación del defecto y validación del fix |
-| Backend Developer | Andrés Pérez | Implementación de la corrección |
-| DevOps Engineer | Camila Rojas | Despliegue de la versión 1.0.1 |
-| Soporte Técnico | Daniel Morales | Comunicación con el restaurante y mitigación temporal |
+| Equipo de Desarrolló| Equipo de Desarrollo | Implementación de la corrección |
 
 ---
 
